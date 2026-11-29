@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Changuinola Tech Solutions</title>
+  <meta name="description" content="Changuinola Tech Solutions: venta de accesorios, reparación y mantenimiento de computadoras en Changuinola, Bocas del Toro.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO (común a todas las páginas) -->
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand"><img src="img/logo.png" alt="Logotipo de Changuinola Tech Solutions" class="logo"></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Productos</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+      <a class="btn btn-whatsapp btn-sm nav-wa" href="contacto.html" data-wa="general">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Ponte en <span>contacto</span></h1>
+        <p>Escríbenos, llámanos o visítanos en Changuinola</p>
+      </div>
+    </section>
+    <section>
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h2 class="title">Nuestros <span>datos</span></h2>
+          <div class="info-item">
+            <div class="icon-wrap">📱</div>
+            <div><strong>Teléfonos</strong><br>
+              <a href="tel:+50768856789">6885-6789</a> &nbsp;|&nbsp; <a href="tel:+5077585676">758-5676</a></div>
+          </div>
+          <div class="info-item">
+            <div class="icon-wrap">✉️</div>
+            <div><strong>Correo</strong><br><a href="mailto:montecer82@gmail.com">montecer82@gmail.com</a></div>
+          </div>
+          <div class="info-item">
+            <div class="icon-wrap">📍</div>
+            <div><strong>Ubicación</strong><br>Changuinola, Bocas del Toro, Panamá</div>
+          </div>
+          <div class="info-item">
+            <div class="icon-wrap">🕗</div>
+            <div><strong>Horario de atención</strong><br>Lunes a sábado, de 8:00 a.m. a 5:00 p.m.</div>
+          </div>
+          <a href="#" data-wa="general" class="btn btn-whatsapp" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+
+        <form class="form reveal" id="contactForm">
+          <div class="form-row">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="tel" name="telefono" placeholder="Tu teléfono" required>
+          </div>
+          <select name="interes" required>
+            <option value="" disabled selected>¿Qué necesitas?</option>
+            <option>Consulta de productos</option>
+            <option>Reparación de laptop o PC</option>
+            <option>Mantenimiento o limpieza</option>
+            <option>Instalación de programas o sistema operativo</option>
+            <option>Promociones</option>
+          </select>
+          <textarea name="mensaje" rows="4" placeholder="Describe tu consulta o el problema de tu equipo"></textarea>
+          <button type="submit" class="btn btn-primary">Enviar consulta por WhatsApp</button>
+          <small class="hint">Tu mensaje se abrirá en WhatsApp para enviarlo directamente.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>CHANGUINOLA TECH SOLUTIONS</strong> · "Tu tecnología en buenas manos"</p>
+      <p>© <span id="year"></span> Changuinola, Bocas del Toro, Panamá</p>
+    </div>
+  </footer>
+
+  <a href="#" data-wa="general" class="wa-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.4 11.4 0 0 0 4.4 3.9c2.1.9 2.5.7 3 .7a2.5 2.5 0 0 0 1.6-1.2 2 2 0 0 0 .1-1.2c-.1-.1-.2-.2-.5-.3z"/></svg>
+  </a>
+
+  <button class="music-btn" id="musicBtn" aria-pressed="false">🎵 <span>Activar música</span></button>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <img src="" alt="" id="lightboxImg">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

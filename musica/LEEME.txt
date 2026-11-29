@@ -1,0 +1,15 @@
+CARPETA DE MÚSICA DE FONDO - Changuinola Tech Solutions
+========================================================
+
+1. Pon tu canción en esta carpeta (formato MP3 recomendado).
+2. Ponle el nombre fondo.mp3  (o cualquier nombre que prefieras).
+3. Si usaste otro nombre, cámbialo en script.js:
+      const MUSIC_FILE = "musica/fondo.mp3";
+4. Recarga la página. La música comienza solo cuando el visitante
+   presiona el botón "Activar música".
+
+Si no hay ningún archivo, el sitio usa una música ambiental
+generada automáticamente.
+
+Consejo: usa música libre de derechos o una canción que tengas
+permiso de usar.
